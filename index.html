@@ -4,11 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>외계인 사냥</title>
-  <script type="module" crossorigin src="./assets/index-DqLKY3Od.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bb9WnsMR.css">
+  <script type="module" crossorigin src="./assets/index-DlQLFzT4.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C_UxvG_x.css">
 </head>
 <body>
   <canvas id="game"></canvas>
+
+  <!-- 가상 조이스틱 존 (터치) — playing 상태에서 활성화, 좌측 하단 46%×44% -->
+  <div id="joy-zone">
+    <div id="joy-base"><div id="joy-knob"></div></div>
+  </div>
 
   <!-- HUD 오버레이 -->
   <div id="hud">
@@ -61,9 +66,9 @@
     남산타워의 불빛이 깜빡이고, 한강이 봉쇄되었다.<br />
     마지막 요격기 파일럿 — 당신의 임무는 ALL CLEAR가 아니라 ALL KILL이다.</p>
     <div class="controls">
-      <div><b>이동</b> 방향키 / WASD / 드래그</div>
-      <div><b>사격</b> Space (누르고 있기)</div>
-      <div><b>파워업</b> 최대 10단계 · 4단계부터 관통 plasma 랜스 해금</div>
+      <div><b>이동</b> 방향키 / WASD / 드래그 · 모바일: 좌측 하단 조이스틱</div>
+      <div><b>사격</b> Space (누르고 있기) · 모바일: 자동 사격</div>
+      <div><b>파워업</b> 최대 10단계 · 4단계 관통 랜스 · 8단계 플라즈마 오브</div>
       <div><b>폭탄</b> X / Shift / 우측 버튼</div>
       <div><b>일시정지</b> P · <b>음소거</b> M</div>
     </div>
